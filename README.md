@@ -1,2 +1,2 @@
-# ex
+# exercicos POO
 ex poo
