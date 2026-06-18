@@ -1,2 +1,2 @@
-# exercicos POO
+# exercicios POO
 ex poo
